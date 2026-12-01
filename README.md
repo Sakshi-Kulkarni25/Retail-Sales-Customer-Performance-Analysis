@@ -137,11 +137,6 @@ Key features:
 
 ![Customer & Product Analysis Dashboard](Screenshots/6.Customer%20%26%20Product%20Analysis%20Dashboard.png)
 
-### 📊 Power BI Dashboard File
-
-**File Name:** `Retail_Sales_Customer_Performance_Dashboard.pbix`
-
-The Power BI report includes interactive dashboards for retail sales, customer analysis, and product performance. Download the PBIX file from this repository and open it in Power BI Desktop to explore the report.
 
 ### 3. Power BI Data Model
 
