@@ -35,6 +35,8 @@ Python was used for data cleaning, feature engineering, and exploratory data ana
 * **Transformed Columns:** 33
 * **Data Type:** Retail orders, products, customers, sales, discounts, and profits
 
+- **Dataset Source:** [Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
+
 The dataset was cleaned and enhanced with additional analytical columns to support deeper business analysis.
 
 ## 🧹 Data Cleaning & Preparation
